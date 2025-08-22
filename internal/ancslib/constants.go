@@ -51,9 +51,9 @@ const (
 type CommandID int
 
 const (
-	GetNotificationAttributes CommandID = iota
-	GetAppAttributes
-	PerformNotificationAction
+	GetNotificationAttributesID CommandID = iota
+	GetAppAttributesID
+	PerformNotificationActionID
 )
 
 type NotificationAttributeID int
@@ -76,8 +76,8 @@ const (
 	Negative
 )
 
-type AppAttributesID int
+type AppAttributeID int
 
 const (
-	DisplayName AppAttributesID = iota
+	DisplayName AppAttributeID = iota
 )

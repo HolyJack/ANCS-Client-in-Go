@@ -24,7 +24,7 @@ func main() {
 
 		err = ancsService.Enable()
 		if err != nil {
-			log.Println("Someting went wrong while enbbling ANCS: ", err)
+			log.Println("Someting went wrong while enabling ANCS: ", err)
 			continue
 		}
 	}
